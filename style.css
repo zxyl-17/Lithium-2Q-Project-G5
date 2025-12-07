@@ -1,0 +1,885 @@
+body {
+  overflow-x: hidden;
+  overflow-y: scroll;
+}
+
+@media (max-width: 768px) {
+  .main {
+    flex-direction: column;
+  }
+
+  .main2 {
+    flex-direction: column;
+  }
+
+  .navbar {
+    flex-direction: column;
+  }
+
+  .one {
+    flex-direction: column;
+  }
+
+  .AR {
+    flex-direction: column;
+  }
+
+  .lifestyle {
+    flex-direction: column;
+  }
+
+  .text-section2 {
+    flex-direction: column;
+  }
+
+  .Title {
+    flex-direction: column;
+  }
+
+  .text-section3 {
+    flex-direction: column;
+  }
+
+  .text-section4 {
+    flex-direction: column;
+  }
+
+
+  .basketball {
+    flex-direction: column;
+  }
+
+  .volleyball {
+    flex-direction: column;
+  }
+  .bball {
+    flex-direction: column;
+  }
+
+  .bball2 {
+    flex-direction: column;
+  }
+
+  .vball {
+    flex-direction: column;
+  }
+
+  .vb2 {
+    flex-direction: column;
+  }
+
+
+  .Names1 {
+    flex-direction: column;
+  }
+
+  .Names2 {
+    flex-direction: column;
+  }
+
+  .earthquake {
+    flex-direction: column;
+  }
+
+  .pisay {
+    flex-direction: column;
+  }
+
+  .outoforder {
+    flex-direction: column;
+  }
+
+  .fashionshow {
+    flex-direction: column;
+  }
+
+  .VS {
+    flex-direction: column;
+  }
+
+  .AR {
+    flex-direction: column;
+  }
+  
+}
+
+
+
+.header {
+  background-color: rgb(222, 0, 0);
+  margin-top: -10px;
+  margin-left: -10px;
+  margin-right: -10px;
+  padding: 10px;
+  text-align: center;
+}
+
+
+
+.header a {
+  text-decoration: none;
+  font-size: 50px;
+  font-family: 'Times New Roman', Times, serif;
+  color: black;
+}
+
+.header a:hover {
+  border: 2px solid black;
+  background-color: white;
+  color: rgb(222, 0, 0);
+}
+
+.header img {
+
+  width: 75px;
+  height: 75px;
+}
+
+.navbar {
+  background-color: rgb(201, 201, 201);
+  margin-right: -10px;
+  margin-left: -10px;
+  display: flex;
+}
+
+.navitem a {
+  font-size: 20px;
+  margin: 150px;
+  color: black;
+  text-decoration: none;
+  text-align: center;
+  border-radius: 10px;
+  text-decoration: none;
+}
+
+.navitem a:hover {
+  background-color:
+    rgb(222, 0, 0);
+}
+
+.navactive a {
+  color: black;
+  background-color: rgb(222, 0, 0);
+  border-radius: 0 0 50px 50px / 100px 100px 100px 100px;
+}
+
+
+h1 {
+  text-align: center;
+}
+
+.caption {
+  text-align: center;
+}
+
+.Names1 {
+  margin-left: 150px;
+  display: flex;
+  align-items: center;
+}
+
+
+.Names2 {
+  margin-left: 250px;
+  display: flex;
+}
+
+.ayesha img {
+  height: 70%;
+  width: 50%;
+}
+
+.adarra img {
+  height: 70%;
+  width: 50%;
+}
+
+.lyxz img {
+  height: 70%;
+  width: 50%;
+}
+
+.laurice img {
+  height: 70%;
+  width: 50%;
+}
+
+.jillian img {
+  height: 70%;
+  width: 45%;
+}
+
+.main2 {
+  display: flex;
+}
+
+
+.content {
+  margin-top: 20px;
+  margin-right: 100px;
+  margin-left: 30px;
+}
+
+.content img {
+  margin-top: -20px;
+  height: 60%;
+  width: 100%;
+}
+
+.content h2 {
+  padding: 10px;
+  background-color: rgb(222, 0, 0);
+
+}
+
+.content a {
+  text-decoration: none;
+  color: black;
+  font-size: 20px;
+}
+
+.content a:hover {
+  color: rgb(222, 0, 0);
+}
+
+.one {
+  display: flex;
+  margin-right: 45px;
+  margin-top: 25px;
+}
+
+.pictures img {
+  max-width: 100%;
+  height: auto;
+}
+
+.pictures a {
+  text-decoration: none;
+  color: black;
+}
+
+.pictures a:hover {
+  color: rgb(222, 0, 0);
+}
+
+.links {
+  margin-top: 55px;
+  text-align: justify;
+  margin-left: -20px;
+}
+
+.links a {
+  font-size: 20px;
+  text-align: justify;
+  text-decoration: none;
+  color: black;
+}
+
+.links a:hover {
+  color: rgb(222, 0, 0);
+}
+
+.lifestyle {
+  display: flex;
+  margin-top: 45px;
+  margin-left: 45px;
+  margin-right: 45px;
+  align-items: flex-start;
+}
+
+.lifestyle img {
+  display: block;
+  height: 45%;
+  width: 45%;
+}
+
+.lifestyle article {
+  font-size: 20px;
+  text-align: justify;
+  margin-right: 25px;
+}
+
+.text-section2 {
+  margin-left: 45px;
+  margin-right: 45px;
+}
+
+.text-section2 article {
+  font-size: 20px;
+}
+
+.pictures img {
+  margin: 45px;
+  height: 45%;
+  width: 45%;
+}
+
+footer {
+  margin-top: 25px;
+  margin-bottom: 25px;
+  opacity: 0.5;
+}
+
+footer a {
+  text-decoration: none;
+  color: black;
+}
+
+hr {
+  border: 1px solid black;
+  opacity: 0.5;
+
+}
+
+.articles_lifestyle {
+  margin: 5%;
+}
+
+.earthquake {
+  border: 2px solid rgb(222, 0, 0);
+  padding: 6px;
+  display: flex;
+}
+
+.earthquake-pic img {
+  height: 100%;
+  width: 100%;
+
+}
+
+.earthquake-article {
+  margin-left: 20px;
+  margin-right: 20px;
+}
+
+.earthquake-article h2 {
+  text-align: center;
+  font-size: 50px;
+}
+
+.earthquake-article a {
+  text-align: justify;
+  text-decoration: none;
+  color: black;
+  font-size: 20px;
+}
+
+.earthquake-article a:hover {
+  color: rgb(222, 0, 0);
+}
+
+.pisay {
+  border: 2px solid rgb(222, 0, 0);
+  padding: 6px;
+  display: flex;
+  margin-top: 20px;
+}
+
+.pisay-pic img {
+  height: 100%;
+  width: 100%;
+}
+
+.pisay-article {
+  margin-left: 20px;
+  margin-right: 20px;
+}
+
+.pisay-article h2 {
+  text-align: center;
+  font-size: 50px;
+}
+
+.pisay-article a {
+  text-align: justify;
+  text-decoration: none;
+  color: black;
+  font-size: 20px;
+}
+
+.pisay-article a:hover {
+  color: rgb(222, 0, 0);
+}
+
+.Nav a {
+  text-decoration: none;
+  color: black;
+  border: 2px solid white;
+  background-color: white;
+}
+
+.Nav a:hover {
+  color: white;
+    background-color: rgb(222, 0, 0);
+}
+
+.articles_entertainment {
+  margin: 5%;
+}
+
+.outoforder {
+  border: 2px solid rgb(222, 0, 0);
+  padding: 6px;
+  display: flex;
+}
+
+.outoforder-pic img {
+  height: 100%;
+  width: 100%;
+
+}
+
+.outoforder-article {
+  margin-left: 20px;
+  margin-right: 20px;
+}
+
+.outoforder-article h2 {
+  text-align: center;
+  font-size: 50px;
+}
+
+.outoforder-article a {
+  text-align: justify;
+  text-decoration: none;
+  color: black;
+  font-size: 20px;
+}
+
+.outoforder-article a:hover {
+  color: rgb(222, 0, 0);
+}
+
+.fashionshow {
+  border: 2px solid rgb(222, 0, 0);
+  padding: 6px;
+  display: flex;
+}
+
+.fashionshow-pic img {
+  height: 100%;
+  width: 100%;
+
+}
+
+.fashionshow-article {
+  margin-left: 20px;
+  margin-right: 20px;
+}
+
+.fashionshow-article h2 {
+  text-align: center;
+  font-size: 50px;
+}
+
+.fashionshow-article a {
+  text-align: justify;
+  text-decoration: none;
+  color: black;
+  font-size: 20px;
+}
+
+.fashionshow-article a:hover {
+  color: rgb(222, 0, 0);
+}
+
+.Title h1 {
+  text-align: left;
+  margin-left: 45px;
+}
+
+.lifestyle_2 {
+  display: flex;
+}
+
+.lifestyle_2 img {
+  height: 40%;
+  width: 40%;
+  margin-left: 45px;
+  margin-right: 25px;
+
+}
+
+.text-section3 article {
+  align-items: left;
+  text-align: justify;
+  font-size: 20px;
+}
+
+.dorm_image img {
+  height: 400px;
+  width: 400px;
+}
+
+.EQ img {
+  height: 400px;
+  width: 400px;
+}
+
+.dorm-manager {
+  display: flex;
+  margin-left: 45px;
+  margin-right: 45px;
+}
+
+.dorm-manager img {
+  height: 40%;
+  width: 40%;
+}
+
+.dorm-manager h1 {
+  text-align: justify;
+  margin-right: 45px;
+}
+
+.dorm-article article {
+  font-size: 20px;
+  margin-right: 20px;
+  text-align: justify;
+}
+
+.motto {
+  margin-left: 45px;
+  margin-bottom: 25px;
+}
+
+.lifestyle_3 article {
+  font-size: 20px;
+  margin-left: 45px;
+  margin-top: 25px;
+  margin-right: 25px;
+  text-align: justify;
+}
+
+.text-section4 {
+  display: flex;
+}
+
+.text-section4 img {
+  height: 50%;
+  width: 50%;
+  margin-right: 35px;
+  margin-top: 25px;
+}
+
+.text-section4 article {
+  margin-right: 45px;
+  font-size: 20px;
+  text-align: justify;
+}
+
+
+
+
+.articles_sports {
+  margin: 5%;
+}
+
+.basketball {
+  border: 2px solid rgb(222, 0, 0);
+  padding: 6px;
+  display: flex;
+}
+
+.basketball-pic img {
+  height: 100%;
+  width: 100%;
+
+}
+
+.basketball-article {
+  margin-left: 20px;
+  margin-right: 20px;
+}
+
+.basketball-article h2 {
+  text-align: center;
+  font-size: 50px;
+}
+
+.basketball-article a {
+  text-align: justify;
+  text-decoration: none;
+  color: black;
+  font-size: 20px;
+}
+
+.basketball-article a:hover {
+  color: rgb(222, 0, 0);
+}
+
+.volleyball {
+  border: 2px solid rgb(222, 0, 0);
+  padding: 6px;
+  display: flex;
+}
+
+.volleyball-pic img {
+  height: 100%;
+  width: 100%;
+
+}
+
+.volleyball-article {
+  margin-left: 20px;
+  margin-right: 20px;
+}
+
+.volleyball-article h2 {
+  text-align: center;
+  font-size: 50px;
+}
+
+.volleyball-article a {
+  text-align: justify;
+  text-decoration: none;
+  color: black;
+  font-size: 20px;
+}
+
+.volleyball-article a:hover {
+  color: rgb(222, 0, 0);
+}
+
+.bball {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin: auto;
+  max-width: 900px;
+  padding: 20px;
+}
+
+article p {
+  text-align: left;
+  font-family: 'Times New Roman', Times, serif;
+  color: #010f21;
+  font-size: 17px;
+  line-height: 1.6;
+  margin-bottom: 15px;
+}
+
+.bball h2 {
+  font-size: 18px;
+  color: #555;
+  margin-bottom: 10px;
+  text-align: center;
+}
+
+.bball h1 {
+  font-family: Georgia, 'Times New Roman', Times, serif;
+  font-size: 44px;
+  text-align: center;
+  margin: 20px;
+  color: #0a0a0a;
+}
+
+.bball img {
+  height: 600px;
+  width: 1000px;
+}
+
+.bball2 {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin: auto;
+  max-width: 900px;
+  padding: 20px;
+}
+
+article p {
+  text-align: left;
+  font-family: 'Times New Roman', Times, serif;
+  color: #010f21;
+  font-size: 17px;
+  line-height: 1.6;
+  margin-bottom: 15px;
+}
+
+.bball2 h2 {
+  font-size: 18px;
+  color: #555;
+  margin-bottom: 10px;
+  text-align: center;
+}
+
+.bball2 h1 {
+  font-family: Georgia, 'Times New Roman', Times, serif;
+  font-size: 44px;
+  text-align: center;
+  margin: 20px;
+  color: #0a0a0a;
+}
+
+.bball2 img {
+  height: 600px;
+  width: 1000px;
+}
+
+.vball {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin: auto;
+  max-width: 900px;
+  padding: 20px;
+}
+
+.vball h4 {
+  font-size: 18px;
+  color: #555;
+  margin-bottom: 1px;
+  text-align: center;
+}
+
+.vball h3 {
+  font-family: Georgia, 'Times New Roman', Times, serif;
+  font-size: 30px;
+  display: block;
+  display: block;
+  margin: 35px;
+  color: #0a0a0a;
+  text-align: center;
+}
+
+.vball img {
+  height: 600px;
+  width: 1000px;
+}
+
+footer {
+  text-align: left;
+  width: 1000px;
+  font-size: 15px;
+  color: #555;
+  font-style: italic;
+  margin-left: 20px;
+  margin: 20px;
+}
+
+footer a:hover {
+  text-align: left;
+  width: 1000px;
+  font-size: 15px;
+  color: #555;
+  font-style: italic;
+  margin-left: 20px;
+  margin: 5px;
+}
+
+.vb2 {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin: auto;
+  max-width: 900px;
+  padding: 20px;
+}
+
+.vb2 h4 {
+  font-size: 18px;
+  color: #555;
+  margin-bottom: 1px;
+  text-align: center;
+}
+
+.vb2 h3 {
+  font-family: Georgia, 'Times New Roman', Times, serif;
+  font-size: 30px;
+  display: block;
+  display: block;
+  margin: 35px;
+  color: #0a0a0a;
+  text-align: center;
+}
+
+.vb2 img {
+  height: 600px;
+  width: 1000px;
+}
+
+footer {
+  text-align: left;
+  width: 1000px;
+  font-size: 15px;
+  color: #555;
+  font-style: italic;
+  margin-left: 20px;
+  margin: 20px;
+}
+
+footer a:hover {
+  text-align: left;
+  width: 1000px;
+  font-size: 15px;
+  color: #555;
+  font-style: italic;
+  margin-left: 20px;
+  margin: 5px;
+}
+
+
+.AR {
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  gap: 20px;
+  padding: 20px;
+}
+
+.AR_pic img {
+  width: 300px;
+  height: 100%px;
+}
+
+.text {
+  flex: 1;
+}
+
+.text h2 {
+  font-size: 26px;
+  margin-bottom: 12px;
+}
+
+.text article {
+  font-size: 18px;
+  line-height: 1.6;
+  margin-bottom: 15px;
+  text-align: justify;
+}
+
+.VS {
+  display: flex;
+  flex-direction: row;
+  width: 100%;
+  margin-top: 40px;
+  min-height: 60vh;
+}
+
+.ltext {
+  width: 50%;
+  padding: 20px;
+  font-size: 18px;
+  line-height: 1.6;
+  margin-bottom: 15px;
+  text-align: justify;
+}
+
+.rcontent {
+  width: 50%;
+  padding: 20px;
+  font-size: 18px;
+  line-height: 1.6;
+  margin-bottom: 15px;
+  text-align: justify;
+}
+
+.rcontent img {
+  width: 100%;
+  height: auto;
+}
+
+.rcontent p {
+  font-size: 20px;
+}
